@@ -85,15 +85,11 @@ I have also worked as a project administrator and maintainer for:
 ---
 ## AI-Native Engineering & Execution
 
-- **AI-Native Development**: Integrating AI throughout the software development lifecycle, using AI coding systems as engineering collaborators for architecture exploration, implementation, debugging, testing, refactoring, and documentation.
-- **Agentic Workflow Orchestration**: Designing and coordinating multi-step, tool-using AI workflows with structured context, task decomposition, execution planning, feedback loops, and human-in-the-loop controls.
-- **AI-Assisted Problem Solving**: Leveraging LLMs for technical research, reasoning, system exploration, root-cause analysis, and rapid experimentation while independently validating outputs and engineering decisions.
-- **Context Engineering & Repository Grounding**: Structuring prompts, instructions, project context, codebase knowledge, and tool access to improve AI relevance, consistency, and execution accuracy across complex engineering tasks.
-- **AI-Driven SDLC & Iterative Engineering**: Applying AI-assisted workflows across requirements analysis, architecture design, implementation, test generation, code review, debugging, and continuous refinement.
-- **Human-AI Collaboration & Delegation**: Breaking complex engineering problems into manageable tasks, delegating suitable work to AI systems, reviewing generated outputs, and maintaining human oversight over critical decisions.
-- **LLM Evaluation & Output Validation**: Assessing AI-generated outputs through structured testing, source-backed verification, deterministic checks, benchmark datasets, and iterative feedback to improve reliability and reduce hallucinations.
-- **AI Toolchain Integration & Automation**: Connecting LLMs, coding agents, APIs, developer tools, and external services into cohesive workflows that automate repetitive tasks and accelerate engineering execution.
-- **Adaptive AI Leverage**: Selecting and orchestrating appropriate AI models, tools, and workflows based on task complexity, context requirements, performance constraints, and expected outcomes.
+- **AI-Native Development:** Integrating AI coding systems across the software development lifecycle—from architecture and implementation to testing, debugging, and documentation.
+- **Agentic Workflow Orchestration:** Designing multi-step, tool-using AI workflows through task decomposition, context management, execution planning, and feedback loops.
+- **Context Engineering & AI-Assisted Problem Solving:** Grounding LLMs in project context and codebases to support technical research, reasoning, debugging, and complex engineering tasks.
+- **Human-AI Collaboration & Output Validation:** Delegating suitable tasks to AI systems while maintaining human oversight and validating outputs through testing, source verification, and deterministic checks.
+- **AI Toolchain Integration & Automation:** Connecting LLMs, coding agents, APIs, and developer tools into efficient workflows, selecting appropriate models and tools based on task requirements.
 
 ---
 ## 🧰 Technical Skills
