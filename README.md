@@ -22,12 +22,12 @@ I'm a Computer Science & Engineering undergraduate who learns by building, contr
 
 I prefer building systems that solve concrete engineering problems—not just technology demos.
 
-| Project | What it does |
+| **Project** | **What it does** |
 |---|---|
 | [Smart Meeting Automation & Audit Agent](https://github.com/AseemPrasad/meeting-automation-audit-agent) | AI-assisted compliance auditing with adversarial verification, evidence-linked findings, and tamper-evident records. |
 | [CASL — Context-Aware Smart Linker](https://github.com/AseemPrasad/Context-Aware-Smart-Linker) | Context-aware financial and regulatory research using hybrid RAG, reranking, and source-grounded citations. |
 | [OpenProgs — SecureAI](https://github.com/AseemPrasad/OpenProgs) | A security-focused execution runtime for autonomous AI agents, built around operating-system isolation and execution auditing. |
-| [Bio-Credential Protocol](https://github.com/AseemPrasad/Bio-Credential-Protocol) | A biological-resource traceability and regulatory compliance platform using cryptographic provenance and evidence reconciliation. |
+| [EvenRegman](https://github.com/AseemPrasad/EvenRegman) | An event registration platform designed for reliable concurrent registration, using Redis Lua scripts and MongoDB transactions. |
 | [LimitlessCLI](https://github.com/AseemPrasad/LimitlessCLI) | A Rust-powered developer environment diagnostic and automated repair toolkit. |
 | [JevGuard](https://github.com/AseemPrasad/JevGuard) | A deterministic governance and reliability layer for structured AI decisions. |
 | [Aegis File System](https://github.com/AseemPrasad/Aegis-File-System) | Distributed file storage infrastructure with content-defined chunking, deduplication, and asynchronous processing. |
